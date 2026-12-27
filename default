@@ -9,7 +9,8 @@ server {
     server_name  example.com www.example.com; 
     port_in_redirect off;
 
-    location / {            
+    location / {
+        index index.php index.html;
         try_files $uri $uri/ /index.php?$args;
     }
 
